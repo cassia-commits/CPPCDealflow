@@ -1,0 +1,27 @@
+name: Catalytic News Monitor
+
+on:
+  schedule:
+    # Twice a day at 13:17 and 20:17 UTC (off the top of the hour to avoid GitHub delays)
+    - cron: "17 13,20 * * *"
+  workflow_dispatch:   # manual "Run workflow" button
+    inputs:
+      lookback_days:
+        description: "Days of news to search (use 14 for the first run, 3 is normal)"
+        default: "3"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - run: pip install -r requirements.txt
+      - run: python monitor.py
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+          LOOKBACK_DAYS: ${{ github.event.inputs.lookback_days || '3' }}
