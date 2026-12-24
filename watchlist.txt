@@ -1,0 +1,98 @@
+# COMPANY WATCHLIST - one per line:  Official Name | alias | alias  [broad]
+# [broad] = very large/general name: only searched together with recycling/packaging words,
+#           so earnings and unrelated news don't flood the feed. Remove the tag to search the name alone.
+# Lines starting with # are ignored. You can also type companies into the Companies tab.
+# Aliases of 4 letters or fewer are matched in headlines only (case-sensitive), never searched.
+
+Waste Management, Inc. | WM  [broad]
+Republic Services, Inc. | Republic Services  [broad]
+Waste Connections, Inc. | Waste Connections | WCN  [broad]
+GFL Environmental Inc. | GFL | GFL Environmental  [broad]
+Casella Waste Systems, Inc. | Casella | Casella Waste  [broad]
+Recology Inc. | Recology | Recology San Francisco  [broad]
+Rumpke Waste & Recycling | Rumpke | Rumpke Consolidated Companies  [broad]
+Sims Limited | Sims Municipal Recycling | Sims Recycling  [broad]
+Texas Disposal Systems | Texas Disposal Systems Landfill
+Eureka Recycling | Eureka! Recycling | Eureka Recycling Minneapolis
+Single Stream Recyclers LLC | Single Stream Recyclers | SSR Sarasota
+Envision Plastics | Envision Plastics Industries | Envision Plastics Reidsville
+KW Plastics | KW Plastic Recycling | KW Plastics Recycling Division
+Avangard Innovative | Avangard Innovative LP | Avangard Innovative Houston
+Clear Path Recycling | Clear Path Recycling LLC | Clear Path Fernley
+Verdeco Recycling | Verdeco Recycling Inc | Verdeco Recycling Miami
+PureCycle Technologies, Inc. | PureCycle | PCT Ironton
+Cyclyx International | Cyclyx | Cyclyx Circularity Center
+Eastman Chemical Company | Eastman Renewal  [broad]
+Loop Industries, Inc. | Loop Industries
+Origin Materials, Inc. | Origin Materials | Origin Materials Sacramento
+NatureWorks LLC | NatureWorks | Ingeo
+Danimer Scientific, Inc. | Danimer Scientific | Danimer
+Footprint International | The Footprint Company
+Pulpex Limited | Pulpex | Pulpex Bottle
+Sulapac Oy | Sulapac | Sulapac Ltd
+Notpla Limited | Notpla | Notpla Seaweed Packaging
+Graphic Packaging International, LLC | Graphic Packaging  [broad]
+Sonoco Products Company | Sonoco | Sonoco Products  [broad]
+Huhtamaki Oyj | Huhtamaki | Huhtamaki North America  [broad]
+Pactiv Evergreen Inc. | Pactiv Evergreen | Pactiv  [broad]
+Cascades Inc. | Cascades Containerboard  [broad]
+Smurfit Westrock plc | Smurfit Westrock | WestRock  [broad]
+Green Bay Packaging Inc. | Green Bay Packaging
+Amcor plc | Amcor | Amcor Flexibles  [broad]
+Berry Global Group, Inc. | Berry Global | Berry Plastics  [broad]
+Sealed Air Corporation | Sealed Air | Cryovac  [broad]
+Novolex Holdings, LLC | Novolex | Hilex Poly
+Printpack, Inc. | Printpack | Printpack Flexible Packaging
+ProAmpac Holdings Inc. | ProAmpac | ProAmpac LLC
+Charter Next Generation | Charter NEX | Charter NEX Films
+Plastipak Holdings, Inc. | Plastipak | Plastipak Packaging  [broad]
+Niagara Bottling, LLC | Niagara Bottling  [broad]
+ALPLA Group | ALPLA | ALPLA Werke Alwin Lehner
+AMP Robotics Corp. | AMP Robotics | AMP Cortex
+ZenRobotics Ltd | ZenRobotics | Terex ZenRobotics
+Greyparrot Ltd | Greyparrot | Greyparrot Analyzer
+TOMRA Recycling | TOMRA Sorting Recycling | TOMRA  [broad]
+Bulk Handling Systems | Bulk Handling Systems Inc
+Machinex Industries Inc. | Machinex | Machinex Technologies
+CP Group | CP Manufacturing | CP Group Recycling Systems
+Van Dyk Recycling Solutions | Van Dyk | Van Dyk Baler
+Steinert US | Steinert | STEINERT GmbH
+EREMA Group GmbH | EREMA | EREMA North America
+Starlinger & Co. GmbH | Starlinger | Starlinger Recycling Technology
+Gneuss Inc. | Gneuss | Gneuss Kunststofftechnik
+Herbold Meckesheim GmbH | Herbold Meckesheim | Herbold USA
+Vecoplan LLC | Vecoplan | Vecoplan AG
+Circular Action Alliance | Circular Action Alliance PRO
+The Recycling Partnership | Recycling Partnership
+# (own firm - commented out; remove the # to track) Closed Loop Partners | Closed Loop Infrastructure Fund | Closed Loop Leadership Fund
+New York City Department of Sanitation | NYC DSNY | DSNY  [broad]
+Los Angeles Sanitation and Environment | LA Sanitation | LASAN  [broad]
+Seattle Public Utilities | Seattle Solid Waste  [broad]
+King County Solid Waste Division | King County SWD | King County Solid Waste  [broad]
+Oregon Metro | Metro Regional Government | Metro Solid Waste Portland  [broad]
+City and County of Denver Solid Waste Management | Denver Solid Waste | Denver Recycles  [broad]
+Austin Resource Recovery | City of Austin Resource Recovery  [broad]
+Chicago Department of Streets and Sanitation | DSS Chicago  [broad]
+Philadelphia Streets Department | Philadelphia Sanitation | Philly Streets Recycling  [broad]
+Boston Public Works Department | Boston PWD | City of Boston Recycling  [broad]
+Houston Solid Waste Management Department | Houston SWMD | City of Houston Solid Waste  [broad]
+Miami-Dade Department of Solid Waste Management | Miami-Dade DSWM | Miami-Dade Solid Waste
+Montgomery County Department of Environmental Protection | Montgomery County DEP | Montgomery County MD Solid Waste
+Northeast Maryland Waste Disposal Authority | NMWDA | Northeast Maryland Waste Authority
+Delaware Solid Waste Authority | DSWA | Delaware SWA
+Lancaster County Solid Waste Management Authority | LCSWMA | Lancaster County SWMA
+Hennepin County Environment and Energy | Hennepin County Recycling | Hennepin County Solid Waste
+Connecticut Materials Innovation and Recycling Authority | Connecticut Resources Recovery Authority
+Solid Waste Authority of Palm Beach County | SWA Palm Beach | Palm Beach County SWA
+Los Angeles County Sanitation Districts | LACSD | LA County Sanitation Districts
+StopWaste | Alameda County Waste Management Authority | Alameda County Recycling Board
+Wasatch Front Waste and Recycling District | WFWRD | Wasatch Front Waste District
+CalRecycle | California Department of Resources Recycling and Recovery | Cal Recycle
+Oregon Department of Environmental Quality | Oregon DEQ | DEQ Oregon
+Colorado Department of Public Health and Environment | CDPHE | Colorado Recycling Program
+Washington State Department of Ecology | Washington Ecology | WA Ecology
+Minnesota Pollution Control Agency | MPCA | Minnesota PCA
+Maryland Department of the Environment | Maryland Environment Department
+Maine Department of Environmental Protection | Maine DEP | Maine Stewardship Program
+New Jersey Department of Environmental Protection | NJDEP | NJ DEP
+U.S. Environmental Protection Agency Office of Resource Conservation and Recovery | EPA ORCR  [broad]
